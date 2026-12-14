@@ -22,13 +22,13 @@ Cloning repo and submodules
 
 .. code-block::
 
-   git clone --recursive https://gitlab.com/btmcg/usb-hacking.git
+   git clone --recursive https://github.com/btmcg/usb-hacking.git
 
 or
 
 .. code-block::
 
-   git clone https://gitlab.com/btmcg/usb-hacking.git
+   git clone https://github.com/btmcg/usb-hacking.git
    git submodule update --init --recursive
 
 
